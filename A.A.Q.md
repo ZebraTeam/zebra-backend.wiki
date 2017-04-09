@@ -29,12 +29,12 @@ We have entity classes - AbstractContest with two implementation:
 Then there are problems with REST services. First thing (and easier one) is returning List of all contest. We can create either structure of DTO similar to entities or create one DTO with filed with details for specific contest.
 
 Second more interesting issue is `write` REST methods. We cannot just take one DTO for both types (well there are different _hacks_ we can use) and have one parameter. Probably the answer would be creating additional PUT/POST methods specific for those classes. Eg. 
-GET /contest/
-GET /contest/{id}/
-POST /contest/individial/
-POST /contest/team/
-PUT /contest/individial/
-PUT /contest/team/
-DELETE /contest/{id}/
+* GET /contest/
+* GET /contest/{id}/
+* POST /contest/individial/
+* POST /contest/team/
+* PUT /contest/individial/
+* PUT /contest/team/
+* DELETE /contest/{id}/
 
 #### Answer
